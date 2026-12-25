@@ -58,8 +58,8 @@ class HiOSFeatureUnlocker(private val prefs: Prefs) {
     private fun hookSystemProperties(cl: ClassLoader) {
         val sysProps = HookUtils.findClass("android.os.SystemProperties", cl) ?: return
 
-        for ((name, types) in listOf("get" to arrayOf<String>(String::class.java),
-                                     "get" to arrayOf(String::class.java, String::class.java))) {
+        for ((name, types) in listOf("get" to arrayOf<Any>(String::class.java),
+                                     "get" to arrayOf<Any>(String::class.java, String::class.java))) {
             try {
                 XposedHelpers.findAndHookMethod(sysProps, name, *types, object : XC_MethodHook() {
                     override fun beforeHookedMethod(param: MethodHookParam) {
