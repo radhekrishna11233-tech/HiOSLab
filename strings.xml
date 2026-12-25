@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HiOS Lab</string>
+    <string name="xposed_description">Liquid Glass blur, HiOS feature flags and SystemUI tools for Tecno Spark 30C 5G (Android 14 / HiOS).</string>
+</resources>

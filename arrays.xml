@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Packages LSPosed attaches the module to. -->
+    <string-array name="xposed_scope">
+        <item>com.android.systemui</item>
+        <item>com.transsion.hioslauncher</item>
+        <item>android</item>
+        <!-- Own package: lets the app detect that the module is active. -->
+        <item>com.tecno.hioslab</item>
+    </string-array>
+</resources>
